@@ -74,7 +74,13 @@ Specifies an array of path-entries which are added to the global Search Path in 
 
 **pathes:** contains the pathes, relative to the source folder(see **source_folders**), seperated by semicolon ";".
 
-**platforms:** Specifies the platforms, to add the specified pathes to. If you do not specify this, Win32 is assumed.
+**platforms:** Specifies the platforms, to add the specified pathes to. If you do not specify this, Win32 is assumed. Currently supported values:
+
+*Win32
+*Win64
+*OSX32
+
+Mobile might follow one day. The identifiers used here, are the same as from a DelphiProject-Files **Platforms** section. 
 
 ### browsing_pathes
 same as **search_pathes** but adds the specified pathes to the global Browsing Path in the IDE
