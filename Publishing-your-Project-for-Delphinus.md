@@ -30,6 +30,8 @@ Specifies the minimal supported compiler version, supported by your package
 (Optional)
 Specifies the maximum supported compiler version, supported by your package
 
+_Info:_ you you do not specify a min or max compiler version, its assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **compiler_min** is what you want, to tell the minimum required compiler version for your package
+
 ## Install.json
 Specifies steps for the installation. An example can look like this:
 ```JSON
@@ -98,4 +100,4 @@ Specifies a list of projects to compile. If a project is a package, the path of 
 
 **project:** specifies a relative path to a .dproj Project-File or a .groupproj GroupProjectfile.
 
-_Info:_ For all elements of **search_pathes**, **browsing_pathes**, **source_folders** and **projects**, the properties **compiler_min**, **compiler_max** (to specify a range, see **info.json**) and **compiler** (to specify a specific version) are supported. These allow you to specify specific compilers for each element which results in skipping of an element if the compiler version does fit.
+_Info:_ For all elements of **search_pathes**, **browsing_pathes**, **source_folders** and **projects**, the properties **compiler_min**, **compiler_max** (to specify a range, see **info.json**) and **compiler** (to specify a specific version) are supported. These allow you to specify specific compilers for each element which results in skipping of an element if the compiler version does not fit.
