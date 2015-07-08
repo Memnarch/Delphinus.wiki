@@ -17,7 +17,7 @@ The Info.json contains some meta-information of your package. An example can loo
 }
 ```
 **id:**
-Specifies the ID of your package. Once you have specified one, never ever change it. It's used to Identify a package. If you change this ID afterwards, it becomes incompatible to previous versions, as it's recorgnized as a different one. To gneretae one, use the Delphi IDE by pressing CTRL+Shift+G in a Source-Window or got to http://createguid.com/
+Specifies the ID of your package. Once you have specified one, never ever change it. It's used to Identify a package. If you change this ID afterwards, it becomes incompatible to previous versions, as it's recorgnized as a different one. To generate one, use the Delphi IDE by pressing CTRL+Shift+G in a Source-Window or got to http://createguid.com/
 
 **picture:**
 (Optional)
