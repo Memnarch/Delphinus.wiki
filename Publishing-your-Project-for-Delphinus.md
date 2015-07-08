@@ -3,6 +3,7 @@ To publish your project for Delphinus you need to
 * put it on github
 * add an info.json to the repository root
 * add an install.json to the repository root
+* add at least one version (optional) see: [Versioning your package](https://github.com/Memnarch/Delphinus/wiki/Versioning-your-package)
 * add "Delphinus-Support" (without quotes) to your readme within your repository
 
 ## Info.json
