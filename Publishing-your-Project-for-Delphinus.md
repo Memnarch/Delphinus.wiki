@@ -100,7 +100,7 @@ this will copy the folder _Source\Core_ to _(InstallationDirectory)\source\core_
 
 **recursive:** specifies if it iterates through all subdirectories
 
-**filter:** specifies a list of filters seperated by semicolon ";" to tell which files to copy. You can use stars "*" as Wildcards, to specify simple masks, like "*.pas" or "*.dfm". Internally the Delphi function **MatchesMask** is used.
+**filter:** specifies a list of filters seperated by semicolon ";" to tell which files to copy. You can use stars "`*`" as Wildcards, to specify simple masks, like "*.pas" or "*.dfm". Internally the Delphi function **MatchesMask** is used.
 
 ### projects
 Specifies a list of projects to compile. If a project is a package, the path of the precompiled DCUs is added to the search_pathes before any other specified search_pathes. If a package includes the Designtime-Flag, it's automatically installed for the IDE. A Project is compiled for the enabled platforms in its Project-File (if no platform is specified, like for XE, Win32 is assumed)
