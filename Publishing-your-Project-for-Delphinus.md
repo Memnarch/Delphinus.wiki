@@ -80,7 +80,7 @@ Specifies an array of path-entries which are added to the global Search Path in 
 *Win64
 *OSX32
 
-Mobile might follow one day. The identifiers used here, are the same as from a DelphiProject-Files **Platforms** section. 
+Mobile might follow one day(if i ever get my hands on a mobile-addon, which i doubt). The identifiers used here, are the same as from a DelphiProject-Files **Platforms** section. 
 
 ### browsing_pathes
 same as **search_pathes** but adds the specified pathes to the global Browsing Path in the IDE
