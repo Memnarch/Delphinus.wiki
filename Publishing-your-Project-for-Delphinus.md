@@ -13,7 +13,14 @@ The Info.json contains some meta-information of your package. An example can loo
 	"id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
 	"picture": "Logo.jpg",
 	"compiler_min": 22,
-	"compiler_max": 26
+	"compiler_max": 26,
+        "dependencies":
+        [
+          {
+            "id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
+            "version_min": "v1.0"
+          }
+        ]
 }
 ```
 **id:**
@@ -32,6 +39,13 @@ Specifies the minimal supported compiler version, supported by your package
 Specifies the maximum supported compiler version, supported by your package
 
 _Info:_ you you do not specify a min or max compiler version, its assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **compiler_min** is what you want, to tell the minimum required compiler version for your package
+
+###dependencies 
+Describes a list of packages, and their required minimal version, which need to be installed before installing your package. If a dependencie is not installed or at a lower version than required, it is installed/updated automatically
+
+**id:** The Id of the package which is required
+
+**version_min:** The minimal required version of the package
 
 ## Install.json
 Specifies steps for the installation. An example can look like this:
