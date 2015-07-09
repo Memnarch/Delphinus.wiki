@@ -15,12 +15,12 @@ The Info.json contains some meta-information of your package. An example can loo
 	"compiler_min": 22,
 	"compiler_max": 26,
     "dependencies":
-        [
-          {
-            "id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
-            "version_min": "v1.0"
-          }
-        ]
+     [
+       {
+         "id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
+         "version_min": "v1.0"
+       }
+     ]
 }
 ```
 **id:**
