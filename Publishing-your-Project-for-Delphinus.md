@@ -14,6 +14,7 @@ The Info.json contains some meta-information of your package. An example can loo
 	"picture": "Logo.jpg",
 	"compiler_min": 22,
 	"compiler_max": 26,
+        "first_release": "name of release",
     "dependencies":
      [
        {
@@ -37,6 +38,10 @@ Specifies the minimal supported compiler version, supported by your package
 **compiler_max:**
 (Optional)
 Specifies the maximum supported compiler version, supported by your package
+
+**first_release:**
+(Optional)
+Marks the first release, which supports Delphinus. This is usefull, if your repository contains releases, which you created before Delphinus. Those older releases are not visible to the user through Delphinus.
 
 _Info:_ you you do not specify a min or max compiler version, its assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **compiler_min** is what you want, to tell the minimum required compiler version for your package
 
