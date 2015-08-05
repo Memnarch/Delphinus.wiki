@@ -14,7 +14,7 @@ The Info.json contains some meta-information of your package. An example can loo
 	"picture": "Logo.jpg",
 	"compiler_min": 22,
 	"compiler_max": 26,
-        "first_release": "name of release",
+    "first_release": "name of release",
     "dependencies":
      [
        {
