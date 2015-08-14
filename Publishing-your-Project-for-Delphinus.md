@@ -33,11 +33,11 @@ Specifies a relative path to a jpeg file within your repository, which is presen
 
 **compiler_min:**
 (Optional)
-Specifies the minimal supported compiler version, supported by your package
+Specifies the minimal supported compiler version, supported by your package in its **current** state
 
 **compiler_max:**
 (Optional)
-Specifies the maximum supported compiler version, supported by your package
+Specifies the maximum supported compiler version, supported by your package **current** state
 
 **first_release:**
 (Optional)
