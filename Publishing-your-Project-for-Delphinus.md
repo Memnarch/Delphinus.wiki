@@ -12,7 +12,9 @@ The Info.json contains some meta-information of your package. An example can loo
 {
 	"id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
 	"picture": "Logo.jpg",
-	"compiler_min": 22,
+    "package_compiler_min": 22,
+    "package_compiler_max": 26,
+	"compiler_min": 23,
 	"compiler_max": 26,
     "first_release": "name of release",
     "dependencies":
@@ -31,19 +33,26 @@ Specifies the ID of your package. Once you have specified one, never ever change
 (Optional)
 Specifies a relative path to a jpeg file within your repository, which is presented in the Delphinus GUI for your package. 
 
+**package_compiler_min:**
+Specifies the minimal supported compiler version, supported by your package in its **current** or **past** state. This is used do determine if the current or any of the past releases support a specific compiler and filter it out in the overview.
+
+**package_compiler_max:**
+(Optional)
+Specifies the maximum supported compiler version, supported by your package in its **current** or **past** state. This is used do determine if the current or any of the past releases support a specific compiler and filter it out in the overview.
+
 **compiler_min:**
 (Optional)
-Specifies the minimal supported compiler version, supported by your package in its **current** state
+Specifies the minimal supported compiler version, supported by your package in its **current** state. This is used to determine if a specific version of your package is compatible with a specific compiler and filter it out in the overview.
 
 **compiler_max:**
 (Optional)
-Specifies the maximum supported compiler version, supported by your package **current** state
+Specifies the maximum supported compiler version, supported by your package in its **current** state. This is used to determine if a specific version of your package is compatible with a specific compiler and filter it out in the overview.
 
 **first_release:**
 (Optional)
 Marks the first release, which supports Delphinus. This is usefull, if your repository contains releases, which you created before Delphinus. Those older releases are not visible to the user through Delphinus.
 
-_Info:_ you you do not specify a min or max compiler version, its assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **compiler_min** is what you want, to tell the minimum required compiler version for your package
+_Info:_ you you do not specify a min or max compiler versions, its assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **(package_)compiler_min** is what you want, to tell the minimum required compiler version for your package
 
 ###dependencies 
 Describes a list of packages, and their required minimal version, which need to be installed before installing your package. If a dependencie is not installed or at a lower version than required, it is installed/updated automatically
