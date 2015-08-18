@@ -1,6 +1,6 @@
 # Requirements
 * Delphi XE or Higher
-* Open SSL (most recent version if possible)
+* Open SSL (you can grab it here http://indy.fulgan.com/SSL/)
 
 #Installation
 As Delphinus uses HTTPS requests to fetch packages, it is required to install Open SSL. *libeay32.dll* and *ssleay32.dll* must be accessible to the IDE, either from the PATH-Variable of windows or by putting them into the Bin-Directory of Delphi (However it was reported that this might cause problems sometimes).
