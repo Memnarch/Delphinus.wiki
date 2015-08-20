@@ -134,6 +134,6 @@ this will copy the folder _Source\Core_ to _(InstallationDirectory)\source\core_
 ### projects
 Specifies a list of projects to compile. If a project is a package, the path of the precompiled DCUs is added to the search_pathes before any other specified search_pathes. If a package includes the Designtime-Flag, it's automatically installed for the IDE. A Project is compiled for the enabled platforms in its Project-File (if no platform is specified, like for XE, Win32 is assumed)
 
-**project:** specifies a relative path to a .dproj Project-File or a .groupproj GroupProjectfile.
+**project:** specifies a path to a .dproj Project-File or a .groupproj GroupProjectfile relative to the Source-Folder of the directory the component is installed to.
 
 _Info:_ For all elements of **search_pathes**, **browsing_pathes**, **source_folders** and **projects**, the properties **compiler_min**, **compiler_max** (to specify a range, see **info.json**) and **compiler** (to specify a specific version) are supported. These allow you to specify specific compilers for each element which results in skipping of an element if the compiler version does not fit.
