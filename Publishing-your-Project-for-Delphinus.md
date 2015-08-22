@@ -31,7 +31,7 @@ Specifies the ID of your package. Once you have specified one, never ever change
 
 **picture:**
 (Optional)
-Specifies a relative path to a jpeg file within your repository, which is presented in the Delphinus GUI for your package. 
+Specifies a relative path to a jpeg file within your repository, which is presented in the Delphinus GUI for your package. Maximum size 128*128 Pixel. 
 
 **package_compiler_min:**
 (Optional)
