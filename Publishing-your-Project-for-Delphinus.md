@@ -55,7 +55,7 @@ Marks the first version, which supports Delphinus. This is usefull, if your repo
 
 _Info:_ you you do not specify a min or max compiler versions, its assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **(package_)compiler_min** is what you want, to tell the minimum required compiler version for your package
 
-###dependencies 
+###dependencies (not yet implemented) 
 Describes a list of packages, and their required minimal version, which need to be installed before installing your package. If a dependencie is not installed or at a lower version than required, it is installed/updated automatically
 
 **id:** The Id of the package which is required
