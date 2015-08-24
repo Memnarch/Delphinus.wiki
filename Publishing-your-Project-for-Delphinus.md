@@ -21,7 +21,7 @@ The Info.json contains some meta-information of your package. An example can loo
     "dependencies":
      [
        {
-         "id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
+         "id": "{4FDE0715-83BE-4A22-BCFC-7BE307CFBC8C}",
          "version_min": "v1.0"
        }
      ]
