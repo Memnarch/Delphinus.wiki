@@ -1,4 +1,5 @@
 # Requirements
+* Windows Vista or Higher
 * Delphi XE or Higher
 * Open SSL (you can grab it here http://indy.fulgan.com/SSL/)
 
