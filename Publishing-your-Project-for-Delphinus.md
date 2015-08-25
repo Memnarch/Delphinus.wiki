@@ -34,8 +34,8 @@ Specifies the ID of your package. Once you have specified one, never ever change
 (Optional)
 Specifies a relative path to a jpeg file within your repository, which is presented in the Delphinus GUI for your package. Maximum and optimal size is 128*128 Pixel. 
 Supported file formats:    
-*png
-*jpg
+* png
+* jpg
 
 **package_compiler_min:**
 (Optional)
