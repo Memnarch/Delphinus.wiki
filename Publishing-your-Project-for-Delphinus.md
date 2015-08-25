@@ -2,13 +2,13 @@
 To publish your project for Delphinus you need to
 * put it on github
     * it must be the "original" Repository, Repositories marked as fork are not listed to avoid flooding
-* add an info.json to the repository root
-* add an install.json to the repository root
+* add an Delphinus.Info.json to the repository root
+* add an Delphinus.Install.json to the repository root
 * add at least one version (optional) see: [Versioning your package](https://github.com/Memnarch/Delphinus/wiki/Versioning-your-package)
 * add "Delphinus-Support" (without quotes) to your readme within your repository
 
-## Info.json
-The Info.json contains some meta-information of your package. An example can look like this:
+## Delphinus.Info.json
+The Delphinus.Info.json contains some meta-information of your package. An example can look like this:
 ```JSON
 {
 	"id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
@@ -63,7 +63,7 @@ Describes a list of packages, and their required minimal version, which need to 
 
 **version_min:** The minimal required version of the package
 
-## Install.json
+## Delphinus.Install.json
 Specifies steps for the installation. An example can look like this:
 ```JSON
 {
