@@ -37,7 +37,7 @@ Supported file formats:
 * jpg
 
 **license_type:**
-Specifies the type of license. Use one of the identifiers the SPDX-List:
+Specifies the type of license. Use one of the identifiers of the SPDX-List:
 [http://spdx.org/licenses/](http://spdx.org/licenses/)
 
 
