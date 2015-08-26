@@ -3,6 +3,7 @@ The Delphinus.Info.json contains some meta-information of your package. An examp
 ```JSON
 {
 	"id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
+    "name": "alternative name",
 	"picture": "Logo.jpg",
     "license_type": "MIT",
     "license_file": "License.txt",
@@ -23,6 +24,10 @@ The Delphinus.Info.json contains some meta-information of your package. An examp
 ```
 **id:**
 Specifies the ID of your package. Once you have specified one, never ever change it. It's used to Identify a package. If you change this ID afterwards, it becomes incompatible to previous versions, as it's recorgnized as a different one. To generate one, use the Delphi IDE by pressing CTRL+Shift+G in a Source-Window or got to http://createguid.com/
+
+**name:**
+(Optional)
+An alternative Name which is displayed instead of the regular one. Specify this one, if your repositoryName is just an arbitary workingtitle or confusing. Otherwhise leave this blank, the RepositoryName will be used automatically!
 
 **picture:**
 (Optional)
