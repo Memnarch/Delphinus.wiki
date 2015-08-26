@@ -4,6 +4,9 @@ The Delphinus.Info.json contains some meta-information of your package. An examp
 {
 	"id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
 	"picture": "Logo.jpg",
+    "license_type": "MIT",
+    "license_file": "License.txt",
+    "platforms": "Win32;Win64",
     "package_compiler_min": 22,
     "package_compiler_max": 26,
 	"compiler_min": 23,
@@ -27,6 +30,25 @@ Specifies a relative path to a jpeg file within your repository, which is presen
 Supported file formats:    
 * png
 * jpg
+
+**license_type:**
+Specifies the type of license. Write the short form of the license Name
+Examples:
+* GPL (or GPL-3.0)
+* LGPL (or LGPL-3.0)
+* MPL (or MPL-2.0)
+* MIT
+* Unlicense (for [Public Domain](http://unlicense.org/))
+* OTHER (use this if your license is so custom, it doesn't fit anything else)
+
+**license_file:**
+Relative path within your repository to your license file(usually something like License, License.txt). This file is presented to a User when installing your package.
+
+**platforms:**
+Specifies platforms supported by your Package. Currently supported Identifiers are:
+* Win32
+* Win64
+* OSX32
 
 **package_compiler_min:**
 (Optional)
