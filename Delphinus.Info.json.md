@@ -37,14 +37,9 @@ Supported file formats:
 * jpg
 
 **license_type:**
-Specifies the type of license. Write the short form of the license Name
-Examples:
-* GPL (or GPL-3.0)
-* LGPL (or LGPL-3.0)
-* MPL (or MPL-2.0)
-* MIT
-* Unlicense (for [Public Domain](http://unlicense.org/))
-* OTHER (use this if your license is so custom, it doesn't fit anything else)
+Specifies the type of license. Use one of the identifiers the SPDX-List:
+[http://spdx.org/licenses/](http://spdx.org/licenses/)
+
 
 **license_file:**
 Relative path within your repository to your license file(usually something like License, License.txt). This file is presented to a User when installing your package.
