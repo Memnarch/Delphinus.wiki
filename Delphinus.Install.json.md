@@ -56,7 +56,7 @@ specifies the folders and their files to copy into the source-subdirectory of th
 
 **folder:** specifies the relative path of a folder in your repository to copy into the source-subdirectory
 
-**base:** specifies the base-part of your relative path, which is cut off. This is usefull if your source is already stored in a subdirectory of your repository called "source". This would lead to a targetpath like _(InstallarionDirectory)\source\source_, where the first "source" the the components source-folder, and the second one comes from your repository. Example to avoid this:
+**base:** specifies the base-part of your relative path, which is cut off. This is usefull if your source is already stored in a subdirectory of your repository called "source". This would lead to a targetpath like _(InstallarionDirectory)\source\source_, where the first "source" is the components source-folder, and the second one comes from your repository. Example to avoid this:
 ```JSON
 "folder": "source\\Core",
 "base": "source"
