@@ -30,7 +30,7 @@ Specifies steps for the installation. An example can look like this:
 	"projects":
 	[
 		{
-			"project": "Packages\\DelphiXE6\\Spring4D.Groupproj"
+			"project": "Packages\\DelphiXE6\\MyGroupProject.Groupproj"
 		}
 	]
 }
