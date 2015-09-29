@@ -45,7 +45,7 @@ Specifies the type of license. Use one of the identifiers of the SPDX-List(Like 
 Relative path within your repository to your license file(usually something like License, License.txt). This file is presented to a User when installing your package.
 
 **platforms:**
-Specifies platforms supported by your Package. Currently supported Identifiers are:
+Specifies platforms supported by your Package. If nothing is specified, Win32 is assumed. Currently supported Identifiers are:
 * Win32
 * Win64
 * OSX32
