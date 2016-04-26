@@ -26,6 +26,13 @@ Specifies steps for the installation. An example can look like this:
 			"filter": "*;*.*"
 		}
 	],
+
+    "raw_folders":
+    [
+        {
+            "folder": "DelphiXEBinaries"
+        }
+    ],
 	
 	"projects":
 	[
@@ -73,6 +80,37 @@ this will copy the folder _Source\Core_ to _(InstallationDirectory)\source\core_
 **recursive:** specifies if it iterates through all subdirectories
 
 **filter:** specifies a list of filters seperated by semicolon ";" to tell which files to copy. You can use stars "`*`" as Wildcards, to specify simple masks, like "*.pas" or "*.dfm". Internally the Delphi function **MatchesMask** is used.
+    
+### raw_folders    
+Allows you to import precompiled binaries (Exe, DLL, BPL, etc). In case you want to distribute a Project which is closed source, this is the way to go.     
+**folder:**    
+Specifies the rootfolder for importing files. From there it will expect these subfolders: 
+* lib
+* bin
+* dcp
+* bpl
+* designbpl    
+    
+In each of those subfolders(if you use them) you add a subfolder for each Platform you want to import. The folders have the name of the platform. In those Platformfolders, you add your binaries. Each of the folders above has a specific set of rules:    
+    
+**lib**    
+Will copy all files to the components lib-directory, recursive. Folderstructure is preserved.    
+   
+**bin**    
+Will copy all files to the components bin-directory, recursive. Folderstructure is preserved.    
+    
+**dcp**    
+Will copy all files to Delphis dcp-directory, not recursive. Subfolders are skipped.    
+    
+**bpl**    
+Will copy all files to Delphis bpl-directory, not recursive. Subfolders are skipped.    
+    
+**designbpl**    
+Will copy *.bpl files to Delphis bpl-directory and register them, not recursive, supports only Win32. Subfolders are skipped.
+
+If you want to import a Win32-DLL for registering it as an expert, for example, it will look like this:    
+    
+YourFolder\Bin\Win32\MyExpert.dll    
 
 ### projects
 Specifies a list of projects to compile. If a project is a package, the path of the precompiled DCUs is added to the search_pathes before any other specified search_pathes. If a package includes the Designtime-Flag, it's automatically installed for the IDE. A Project is compiled for the enabled platforms in its Project-File (if no platform is specified, like for XE, Win32 is assumed)
@@ -96,4 +134,4 @@ The default is **FALSE** for a reason. To support **hot_reload** you must carefu
     
 If you still think it is an option for you, please test it carefully.    
 
-_Info:_ For all elements of **search_pathes**, **browsing_pathes**, **source_folders** and **projects**, the properties **compiler_min**, **compiler_max** (to specify a range, see **info.json**) and **compiler** (to specify a specific version) are supported. These allow you to specify specific compilers for each element which results in skipping of an element if the compiler version does not fit.
+_Info:_ For all elements of **search_pathes**, **browsing_pathes**, **source_folders**, **raw_folders**,  **projects** and **experts**, the properties **compiler_min**, **compiler_max** (to specify a range, see **info.json**) and **compiler** (to specify a specific version) are supported. These allow you to specify specific compilers for each element which results in skipping of an element if the compiler version does not fit.
