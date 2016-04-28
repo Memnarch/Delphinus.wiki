@@ -22,11 +22,11 @@ Delphinus uses the **tag** of a release as Versionstring. This string is parsed 
 This works similar to Nuget. It first Compares each Versionnumber of one Version with another. If both Versions are identical up to this point, it will do a Textcompare (not casesensitive) on the PreReleaseTable. An empty PreReleaseLabel is higher than any other. Resulting in a stable version always being on top of unstables.    
 
 ##Example of an ordered list of Versions (first is Highest)
->2.1
->2
->1.9
->1.8.9
->1.8.9-Foo
->1.8.9-Beta
->1.8.9-Alpha    
+>2.1    
+>2    
+>1.9    
+>1.8.9    
+>1.8.9-Foo    
+>1.8.9-Beta    
+>1.8.9-Alpha        
  
