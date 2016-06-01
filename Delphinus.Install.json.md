@@ -1,5 +1,5 @@
 ## Delphinus.Install.json
-Specifies steps for the installation. An example can look like this:
+Specifies steps for the installation. Github is casesensitive, Filenames must match EXACTLY. An example can look like this:
 ```JSON
 {
         "search_pathes": 
