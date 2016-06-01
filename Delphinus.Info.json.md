@@ -1,5 +1,5 @@
 ## Delphinus.Info.json
-The Delphinus.Info.json contains some meta-information of your package. An example can look like this:
+The Delphinus.Info.json contains some meta-information of your package. Github is casesensitive, Filenames must match EXACTLY. An example can look like this:
 ```JSON
 {
 	"id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
