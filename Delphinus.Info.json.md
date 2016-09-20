@@ -27,7 +27,12 @@ Specifies the ID of your package. Once you have specified one, never ever change
 
 **name:**
 (Optional)
-An alternative Name which is displayed instead of the regular one. Specify this one, if your repositoryName is just an arbitary workingtitle or confusing. Otherwhise leave this blank, the RepositoryName will be used automatically!
+An alternative Name which is displayed instead of the regular one. Specify this one, if your repositoryName is just an arbitary workingtitle or confusing. Otherwhise leave this blank, the RepositoryName will be used automatically! However if you specify one, try to keep it short. Extended descriptive text goes into "Description" of your **REPOSITORY**. Delphinus extracts the Description and displays it.
+
+Good Example for Name:
+> AsciiImage
+Bad Example for Name
+> AsciiImage for Delphi 
 
 **picture:**
 (Optional)
