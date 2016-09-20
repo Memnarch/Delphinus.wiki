@@ -31,6 +31,7 @@ An alternative Name which is displayed instead of the regular one. Specify this 
 
 Good Example for Name:  
 > AsciiImage  
+
 Bad Example for Name  
 > AsciiImage for Delphi   
 
