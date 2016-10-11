@@ -17,7 +17,7 @@ The Delphinus.Info.json contains some meta-information of your package. Github i
      [
        {
          "id": "{4FDE0715-83BE-4A22-BCFC-7BE307CFBC8C}",
-         "version_min": "v1.0"
+         "version_min": "1.0"
        }
      ]
 }
