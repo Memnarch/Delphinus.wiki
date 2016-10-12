@@ -8,7 +8,7 @@ If you use the Websetup as described in [Installing Delphinus]](https://github.c
 
 Otherwhise you'll have to compile the project manually from:
 
-> Tools\Commandline\DPM.exe
+> Tools\Commandline\DPM.dproj
 
 # General usage
 If the tool is started without a specific command, it launches in interactive mode. This allows you to fire multiple commands in one run. Use the Pipein Operator "<" to pipein a file instead of manual input to automatically execute a sequence of commands.
