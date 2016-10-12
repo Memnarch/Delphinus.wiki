@@ -20,3 +20,6 @@ If you pipein a file, the last command **MUST BE** "Exit", otherwhise the tool w
 To get help, simply type in the command "Help". It will list all available commands. Use "Help <command>" to get detailed help for a command and "help <command> <switch>" for a specific switch of a command.
 
 Type "Help """ (empty doublequotes!) to get help for the switches you can use when starting DPM.exe without a command.
+
+# Exitcode
+The Exitcode represents the number of failed commands during the session
