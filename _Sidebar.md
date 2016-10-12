@@ -1,6 +1,7 @@
 **General**    
 [Home](https://github.com/Memnarch/Delphinus/wiki)    
-[Installing](https://github.com/Memnarch/Delphinus/wiki/Installing-Delphinus)  
+[Installing](https://github.com/Memnarch/Delphinus/wiki/Installing-Delphinus) 
+[Commandline](https://github.com/Memnarch/Delphinus/wiki/Commandline) 
 [Common Errors](https://github.com/Memnarch/Delphinus/wiki/Common-Errors)  
 **Packages**    
 [Publish a Package](https://github.com/Memnarch/Delphinus/wiki/Publishing-your-Project-for-Delphinus)    
