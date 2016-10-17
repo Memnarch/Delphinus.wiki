@@ -81,6 +81,6 @@ _Info:_ you you do not specify a min or max compiler versions, its assumed it ru
 ###dependencies
 Describes a list of packages, and their required minimal version, which need to be installed before installing your package. If a dependencie is not installed or at a lower version than required, it is installed/updated automatically. All Fields must be given, you can not ommit the **version_min**. A Dependency without **version_min** is ignored. Therefore to add a Package as dependency, it must have at least one version. Please contact the given Packageauthor if there is none (or wait for him to release one if the Package is in early development)
 
-**id:** The Id of the package which is required. YOu can see it if you use the Commandlines **Info** command on the package or visit the projects github-repository and inspect the ID-Field in Delphinus.Info.json.
+**id:** The Id of the package which is required. You can see it if you use the Commandlines **Info** command on the package.
 
 **version_min:** The minimal required version of the package. This field follows the same notation as described in [Rules for naming Versions](https://github.com/Memnarch/Delphinus/wiki/Versioning-your-package#rules-for-naming-versions). Which means you can ommit any leading Trash in front of a Packagerelease (and even ommit trailing zeroes, like 1 is equal to 1.0.0)
