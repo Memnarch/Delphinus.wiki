@@ -1,5 +1,5 @@
 ## Delphinus.Info.json
-The Delphinus.Info.json contains some meta-information of your package. Github is casesensitive, Filenames must match EXACTLY. An example can look like this:
+The Delphinus.Info.json contains some meta-information of your package. Github is case-sensitive, filenames must match EXACTLY. An example looks like this:
 ```JSON
 {
 	"id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
@@ -23,11 +23,11 @@ The Delphinus.Info.json contains some meta-information of your package. Github i
 }
 ```
 **id:**
-Specifies the ID of your package. Once you have specified one, never ever change it. It's used to Identify a package. If you change this ID afterwards, it becomes incompatible to previous versions, as it's recorgnized as a different one. To generate one, use the Delphi IDE by pressing CTRL+Shift+G in a Source-Window or got to http://createguid.com/
+Specifies the ID of your package. Once you have specified one, never ever change it. It's used to identify a package. If you change this ID afterwards, it becomes incompatible to previous versions, as it's recognized as a different one. To generate one, use the Delphi IDE by pressing CTRL+Shift+G in a source window or go to https://guidgenerator.com/
 
 **name:**
 (Optional)
-An alternative Name which is displayed instead of the regular one. Specify this one, if your repositoryName is just an arbitary workingtitle or confusing. Otherwhise leave this blank, the RepositoryName will be used automatically! However if you specify one, try to keep it short. Extended descriptive text goes into "Description" of your **REPOSITORY**. Delphinus extracts the Description and displays it.
+An alternative name which is displayed instead of the regular one. Specify this one, if your repository name is just an arbitary working title or confusing. Otherwhise leave this blank, the repository name will be used automatically! However if you specify one, try to keep it short. Extended descriptive text goes into "description" of your **REPOSITORY**. Delphinus extracts the description and displays it.
 
 Good Example for Name:  
 > AsciiImage  
@@ -37,21 +37,21 @@ Bad Example for Name
 
 **picture:**
 (Optional)
-Specifies a relative path to a jpeg file within your repository, which is presented in the Delphinus GUI for your package. Maximum and optimal size is 128*128 Pixel. 
+Specifies a relative path to an image file within your repository, which is presented in the Delphinus GUI for your package. Maximum and optimal size is 128*128 Pixel. 
 Supported file formats:    
 * png
 * jpg
 
 **license_type:**
-Specifies the type of license. Use one of the identifiers of the SPDX-List(Like GPL-2.0 or MIT):
+Specifies the type of license. Use one of the identifiers of the SPDX-List (like GPL-2.0 or MIT):
 [http://spdx.org/licenses/](http://spdx.org/licenses/)
 
 
 **license_file:**
-Relative path within your repository to your license file(usually something like License, License.txt). This file is presented to a User when installing your package.
+Relative path within your repository to your license file (usually something like License, License.txt). This file is presented to a user when installing your package.
 
 **platforms:**
-Specifies platforms supported by your Package. If nothing is specified, Win32 is assumed. Currently supported Identifiers are:
+Specifies platforms supported by your package. If nothing is specified, Win32 is assumed. Currently supported identifiers are:
 * Win32
 * Win64
 * OSX32
@@ -74,13 +74,13 @@ Specifies the maximum supported compiler version, supported by your package in i
 
 **first_version:**
 (Optional)
-Marks the first version, which supports Delphinus. This is usefull, if your repository contains versions, which you created before Delphinus. Those older versions are not visible to the user through Delphinus.
+Marks the first version, which supports Delphinus. This is useful, if your repository contains versions, which you created before Delphinus. Those older versions are not visible to the user through Delphinus.
 
-_Info:_ you you do not specify a min or max compiler versions, its assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **(package_)compiler_min** is what you want, to tell the minimum required compiler version for your package
+_Info:_ If you do not specify a min or max compiler version, it is assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **(package_)compiler_min** is what you want, to give the minimum required compiler version for your package.
 
 ###dependencies
-Describes a list of packages, and their required minimal version, which need to be installed before installing your package. If a dependencie is not installed or at a lower version than required, it is installed/updated automatically. All Fields must be given, you can not ommit the **version_min**. A Dependency without **version_min** is ignored. Therefore to add a Package as dependency, it must have at least one version. Please contact the given Packageauthor if there is none (or wait for him to release one if the Package is in early development)
+Describes a list of packages, and their required minimal version, which need to be installed before installing your package. If a dependency is not installed or at a lower version than required, it is installed/updated automatically. All fields must be given, you may not omit the **version_min**. A dependency without **version_min** is ignored. Therefore to add a package as dependency, it must have at least one version. Please contact the given package author if there is none (or wait for him to release one if the package is in early development).
 
-**id:** The Id of the package which is required. You can see it if you use the Commandlines **Info** command on the package.
+**id:** The ID of the package which is required. You can see it if you use the Commandlines **Info** command on the package.
 
-**version_min:** The minimal required version of the package. This field follows the same notation as described in [Rules for naming Versions](https://github.com/Memnarch/Delphinus/wiki/Versioning-your-package#rules-for-naming-versions). Which means you can ommit any leading Trash in front of a Packagerelease (and even ommit trailing zeroes, like 1 is equal to 1.0.0)
+**version_min:** The minimal required version of the package. This field follows the same notation as described in [Rules for naming Versions](https://github.com/Memnarch/Delphinus/wiki/Versioning-your-package#rules-for-naming-versions), which means you can omit any leading trash in front of a package release (and even omit trailing zeroes, eg. 1 is equal to 1.0.0).
