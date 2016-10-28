@@ -37,7 +37,7 @@ Bad Example for Name
 
 **picture:**
 (Optional)
-Specifies a relative path to an image file within your repository, which is presented in the Delphinus GUI for your package. Maximum and optimal size is 128*128 Pixel. 
+Specifies a relative path to an image file within your repository, which is presented in the Delphinus GUI for your package. Maximum and optimal size is 128*128 Pixel. Double-Backslashes work for subdirectories, eg. `"picture": "Examples\\Media\\GR32.png"`.
 Supported file formats:    
 * png
 * jpg
@@ -48,10 +48,10 @@ Specifies the type of license. Use one of the identifiers of the SPDX-List (like
 
 
 **license_file:**
-Relative path within your repository to your license file (usually something like License, License.txt). This file is presented to a user when installing your package.
+Relative path within your repository to your license file (usually something like License, License.txt). This file is presented to a user when installing your package.  Forward-slashes are required if the license resides in a subdirectory, eg. `"license_file": "Source/License.txt"`.
 
 **platforms:**
-Specifies platforms supported by your package. If nothing is specified, Win32 is assumed. Currently supported identifiers are:
+Specifies platforms supported by your package, separated by semicolons. If nothing is specified, Win32 is assumed. Currently supported identifiers are:
 * Win32
 * Win64
 * OSX32
