@@ -56,9 +56,9 @@ Specifies an array of path-entries which are added to the global Search Path in 
 
 **platforms:** Specifies the platforms, to add the specified pathes to. If you do not specify this, Win32 is assumed. Currently supported values:
 
-*Win32
-*Win64
-*OSX32
+* Win32
+* Win64
+* OSX32
 
 Mobile might follow one day(if i ever get my hands on a mobile-addon, which i doubt). The identifiers used here, are the same as from a DelphiProject-Files **Platforms** section. 
 
