@@ -2,7 +2,7 @@
 * Windows Vista or Higher
 * Delphi XE or Higher
 
-#Installation
+# Installation
 If you have a Professional Edition or Higher, you can simply use the Webinstaller from my Blog: [Delphinus](http://memnarch.bplaced.net/blog/pojects/all-downloads/?did=19)    
 
 To install Delphinus manually, you need to Compile/Install the Delphinus-Project. Choose the one which is most appropiate for your Delphi. There are packages for XE & XE6. Sou you might want to use the XE-Package for XE-XE5 and XE6 for XE6 and newer.
