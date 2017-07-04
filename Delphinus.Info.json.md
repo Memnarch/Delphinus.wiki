@@ -2,16 +2,16 @@
 The Delphinus.Info.json contains some meta-information of your package. Github is case-sensitive, filenames must match EXACTLY. An example looks like this:
 ```JSON
 {
-	"id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
+    "id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
     "name": "alternative name",
-	"picture": "Logo.jpg",
+    "picture": "Logo.jpg",
     "license_type": "MIT",
     "license_file": "License.txt",
     "platforms": "Win32;Win64",
     "package_compiler_min": 22,
     "package_compiler_max": 26,
-	"compiler_min": 23,
-	"compiler_max": 26,
+    "compiler_min": 23,
+    "compiler_max": 26,
     "first_version": "name of version",
     "report_url": "http://example.com",
     "dependencies":
