@@ -59,6 +59,10 @@ Specifies an array of path-entries which are added to the global Search Path in 
 * Win32
 * Win64
 * OSX32
+* Android 
+* IOSDevice32    
+* IOSDevice64    
+* Linux64
 
 Mobile might follow one day(if i ever get my hands on a mobile-addon, which i doubt). The identifiers used here, are the same as from a DelphiProject-Files **Platforms** section. 
 
