@@ -13,6 +13,7 @@ The Delphinus.Info.json contains some meta-information of your package. Github i
 	"compiler_min": 23,
 	"compiler_max": 26,
     "first_version": "name of version",
+    "report_url": "http://example.com",
     "dependencies":
      [
        {
@@ -77,6 +78,10 @@ Specifies the maximum supported compiler version, supported by your package in i
 Marks the first version, which supports Delphinus. This is useful, if your repository contains versions, which you created before Delphinus. Those older versions are not visible to the user through Delphinus.
 
 _Info:_ If you do not specify a min or max compiler version, it is assumed it runs on all versions (keep in mind that Delphinus is only supported for XE and up). You don't have to specify both. Mostly simply defining **(package_)compiler_min** is what you want, to give the minimum required compiler version for your package.
+
+**report_url:**    
+(Optional)    
+If you use an external Bugtracker and not Githubs, you can use this field to provide the url to the external BugTracker.    
 
 ###dependencies
 Describes a list of packages, and their required minimal version, which need to be installed before installing your package. If a dependency is not installed or at a lower version than required, it is installed/updated automatically. All fields must be given, you may not omit the **version_min**. A dependency without **version_min** is ignored. Therefore to add a package as dependency, it must have at least one version. Please contact the given package author if there is none (or wait for him to release one if the package is in early development).
