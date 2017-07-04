@@ -83,7 +83,7 @@ _Info:_ If you do not specify a min or max compiler version, it is assumed it ru
 (Optional)    
 If you use an external Bugtracker and not Githubs, you can use this field to provide the url to the external BugTracker.    
 
-###dependencies
+### dependencies
 Describes a list of packages, and their required minimal version, which need to be installed before installing your package. If a dependency is not installed or at a lower version than required, it is installed/updated automatically. All fields must be given, you may not omit the **version_min**. A dependency without **version_min** is ignored. Therefore to add a package as dependency, it must have at least one version. Please contact the given package author if there is none (or wait for him to release one if the package is in early development).
 
 **id:** The ID of the package which is required. You can see it if you use the Commandlines **Info** command on the package.
