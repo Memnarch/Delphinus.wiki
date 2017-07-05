@@ -1,5 +1,9 @@
 ## Delphinus.Install.json
-Specifies steps for the installation. Github is casesensitive, Filenames must match EXACTLY. An example can look like this:
+This file specifies steps needed for the installation.
+
+:warning: __Because GitHub is case-sensitive all of the file names must match EXACTLY.__
+
+An example content can look like this:
 ```JSON
 {
         "search_pathes": 
@@ -88,7 +92,7 @@ this will copy the folder _Source\Core_ to _(InstallationDirectory)\source\core_
 ### raw_folders    
 Allows you to import precompiled binaries (Exe, DLL, BPL, etc). In case you want to distribute a Project which is closed source, this is the way to go.     
 **folder:**    
-Specifies the rootfolder for importing files. From there it will expect these subfolders: 
+Specifies the root folder for importing files. From there it will expect these subfolders: 
 * lib
 * bin
 * dcp
@@ -130,8 +134,8 @@ Specifies the DLL to register as IDE-Expert. Delphinus looks for this file into 
 **hot_reload:** (Default is False)    
 Specifies if the IDE-Expert can be loaded/unloaded at any given time. If **TRUE**, Delphinus will load/unload the Expert right after installation/uninstallation. Otherwhise the user will be notified to restart his IDE.    
     
-**IMPORTANT**    
-The default is **FALSE** for a reason. To support **hot_reload** you must carefully clean up everything in your **TerminateWizardProc**. Do not set it to true under the following conditions:    
+⚠️  **IMPORTANT**    
+The default value is **FALSE** not without a reason. To support **hot_reload** you must carefully clean up everything in your **TerminateWizardProc**. Do not set it to true under the following conditions:    
 * You don't know what you are doing
 * You did some runtimepatches to the IDE
 * You registered a Wizard using the *RegisterWizardProc* given as parameter in the Initialization    
