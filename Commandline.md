@@ -13,7 +13,7 @@ Otherwhise you'll have to compile the project manually from:
 # General usage
 If the tool is started without a specific command, it launches in interactive mode. This allows you to fire multiple commands in one run. Use the Pipein Operator "<" to pipein a file instead of manual input to automatically execute a sequence of commands.
 
-**Important**
+⚠️ **Important**
 If you pipein a file, the last command **MUST BE** "Exit", otherwhise the tool will wait for further instructions.
 
 # Help
