@@ -102,10 +102,10 @@ Specifies the root folder for importing files. From there it will expect these s
 In each of those subfolders(if you use them) you add a subfolder for each Platform you want to import. The folders have the name of the platform. In those Platformfolders, you add your binaries. Each of the folders above has a specific set of rules:    
     
 **lib**    
-Will copy all files to the components lib-directory, recursive. Folderstructure is preserved.    
+Will copy all files to the components lib-directory, recursive. Folder structure is preserved.    
    
 **bin**    
-Will copy all files to the components bin-directory, recursive. Folderstructure is preserved.    
+Will copy all files to the components bin-directory, recursive. Folder structure is preserved.    
     
 **dcp**    
 Will copy all files to Delphis dcp-directory, not recursive. Subfolders are skipped.    
