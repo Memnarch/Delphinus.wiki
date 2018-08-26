@@ -12,8 +12,8 @@ An example content looks like this:
     "licenses":
     [
         {
-          "license_type": "MIT",
-          "license_file": "License.txt"
+          "type": "MIT",
+          "file": "License.txt"
         }
     ]
     "platforms": "Win32;Win64",
