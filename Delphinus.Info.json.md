@@ -9,8 +9,13 @@ An example content looks like this:
     "id": "{420D1B9B-86DB-4B1F-8D84-9CAE0F0EB2F6}",
     "name": "alternative name",
     "picture": "Logo.jpg",
-    "license_type": "MIT",
-    "license_file": "License.txt",
+    "licenses":
+    [
+        {
+          "license_type": "MIT",
+          "license_file": "License.txt"
+        }
+    ]
     "platforms": "Win32;Win64",
     "package_compiler_min": 22,
     "package_compiler_max": 26,
@@ -47,12 +52,15 @@ Supported file formats:
 * png
 * jpg
 
-**license_type:**
+### licenses
+An array that allows you to specify the licenses used by this package. Each entry in the array has the properties **type** and **file**
+        
+***type:***
 Specifies the type of license. Use one of the identifiers of the SPDX-List (like GPL-2.0 or MIT):
 [http://spdx.org/licenses/](http://spdx.org/licenses/)
 
 
-**license_file:**
+***file:***
 Relative path within your repository to your license file (usually something like License, License.txt). This file is presented to a user when installing your package.  Forward-slashes are required if the license resides in a subdirectory, eg. `"license_file": "Source/License.txt"`.
 
 **platforms:**
