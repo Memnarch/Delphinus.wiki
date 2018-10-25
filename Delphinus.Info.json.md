@@ -15,7 +15,7 @@ An example content looks like this:
           "type": "MIT",
           "file": "License.txt"
         }
-    ]
+    ],
     "platforms": "Win32;Win64",
     "package_compiler_min": 22,
     "package_compiler_max": 26,
