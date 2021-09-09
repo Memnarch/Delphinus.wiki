@@ -69,7 +69,8 @@ Specifies platforms supported by your package, separated by semicolons. If nothi
 * Win64
 * OSX32
 * OSX64
-* Android    
+* Android
+* Android64
 * IOSDevice32    
 * IOSDevice64    
 * Linux64    
