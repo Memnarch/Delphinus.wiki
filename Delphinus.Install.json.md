@@ -63,7 +63,9 @@ Specifies an array of path-entries which are added to the global Search Path in 
 * Win32
 * Win64
 * OSX32
-* Android 
+* OSX64
+* Android
+* Android64
 * IOSDevice32    
 * IOSDevice64    
 * Linux64
