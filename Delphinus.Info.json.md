@@ -67,7 +67,8 @@ Relative path within your repository to your license file (usually something lik
 Specifies platforms supported by your package, separated by semicolons. If nothing is specified, Win32 is assumed. Currently supported identifiers are:
 * Win32
 * Win64
-* OSX32    
+* OSX32
+* OSX64
 * Android    
 * IOSDevice32    
 * IOSDevice64    
